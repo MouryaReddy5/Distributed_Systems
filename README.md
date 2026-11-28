@@ -1,3 +1,17 @@
+# Distributed Systems
+
+This repository holds two projects, both written from scratch in Go using only the
+standard library:
+
+| Part | Directory | What it is |
+|---|---|---|
+| MapReduce | [`mapreduce/`](mapreduce) | A MapReduce framework after Dean and Ghemawat (OSDI 2004): a coordinator, crash-tolerant workers, atomic output commits. Described in the rest of this file. |
+| Raft and replicated key/value stores | [`raft/`](raft) | Raft consensus (leader election, log replication, persistence, snapshots) after Ongaro and Ousterhout; a linearizable, fault-tolerant key/value service on top of it; and a sharded key/value store with a replicated configuration service and shard migration between replica groups. Includes a simulated RPC network and a linearizability checker. See [`raft/README.md`](raft/README.md). |
+
+The papers both projects follow are in [`Papers/`](Papers).
+
+---
+
 # Distributed Systems: MapReduce in Go
 
 A MapReduce framework written from scratch in Go (standard library only). It follows
