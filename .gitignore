@@ -1,0 +1,10 @@
+# macOS Finder metadata
+.DS_Store
+
+# Build and demo artifacts produced by mapreduce/Makefile
+mapreduce/bin/
+mapreduce/out/
+
+# Stray Unix sockets or temp files from interrupted runs
+*.sock
+.mr-*.tmp-*

@@ -1,0 +1,19 @@
+Before the telegraph, news traveled at the speed of a horse. A message sent from the
+coast might take a week to reach the mountains, and by the time it arrived the
+situation it described had usually changed. Generals and merchants learned to plan
+for a world they could not see.
+
+The signal towers changed that. A chain of towers stood on hilltops, each within
+sight of the next. A keeper in each tower watched the tower to the east through a
+telescope, copied the position of its wooden arms into a logbook, and then set his
+own arms to match, so that the tower to the west could copy him in turn. A message
+could cross the country in an afternoon.
+
+The towers had a weakness. If fog rolled in, or a keeper fell asleep, the message
+stopped. So every message was numbered, and every keeper recorded the last number he
+had passed along. When the fog lifted, the keepers compared numbers and resent
+whatever had been lost. A message that arrived twice was recognized by its number and
+ignored. A message that never arrived was asked for again.
+
+The towers are ruins now, but the idea survived them: count your messages, expect
+some to be lost, and never trust that a silence means the other side is gone.
